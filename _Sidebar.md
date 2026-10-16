@@ -4,6 +4,7 @@
 *   [Using the library](Using-the-library)
 *   [Theorems and manuscript](Theorems-and-Manuscript)
 *   [Whole-manuscript coverage](Manuscript-Coverage)
+*   [Shape-map Ellentuck obligations](Shape-Ellentuck-Validation)
 *   [Proof architecture](Architecture)
 *   [Adversarial referee audit](Adversarial-referee-record)
 *   [Performance and CI](Audit-and-Performance)
